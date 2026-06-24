@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.9</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.example.TodoCalendar.mac</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>timetodo</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>10</string>
+	<key>CFBundleDisplayName</key>
+	<string>时间待办</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>用于把待办事项同步到系统日历，并保留清晰的时间与地点。</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>用于把待办事项同步到系统日历。</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>用于把苹果提醒事项导入到时间待办中统一管理。</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>用于读取苹果提醒事项并导入到待办列表。</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>用于读取提醒事项 App 中未完成的项目并导入到时间待办。</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>用于搜索和展示待办事项的具体地点。</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>用于语音输入待办事项和语音撤销。</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>用于识别语音中的待办事项内容和撤销指令。</string>
+</dict>
+</plist>

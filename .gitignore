@@ -1,0 +1,26 @@
+# Swift / build output
+.build/
+Build/
+DerivedData/
+
+# Xcode generated state
+TodoCalendar.xcodeproj/
+*.xcworkspace/
+*.xcuserdata/
+*.xcuserstate
+
+# SwiftPM local state
+.swiftpm/
+
+# Local Codex skills, not part of the app
+skills/
+
+# macOS
+.DS_Store
+
+# Signing / archives
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.cer
+*.xcarchive
